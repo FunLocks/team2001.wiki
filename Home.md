@@ -5,6 +5,13 @@
 ## Androidアプリ
 
 ## back
+言語とか  
+Go 1.15.5  
+
+フレームワーク  
+gin  
+gorm  
+MySql 1.8.8  
 
 ## ハードウェア
 
